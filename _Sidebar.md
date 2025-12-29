@@ -7,6 +7,7 @@
 - [[FAQ]]
 
 ## Core Documentation
+- [[Books]] ⭐ **NEW**
 - [[API-Reference]]
 - [[State-Management]]
 - [[Browser-Compatibility]]

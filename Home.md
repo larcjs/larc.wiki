@@ -83,10 +83,29 @@ npm install @larcjs/core-lite
 ### Documentation
 
 - 📖 [Full Documentation](https://larcjs.com)
+- 📚 **[Books](Books)** - Complete LARC books (450+ pages, production-ready) ⭐ **NEW**
 - 🚀 [Getting Started Guide](./docs/guides/QUICK-START-GUIDE.md)
 - 📚 [API Reference](./docs/API-REFERENCE.md)
 - 💡 [Examples](https://larcjs.github.io/larc/examples/)
 - ❓ [FAQ](./docs/guides/HN_FAQ.md)
+
+### 📚 LARC Books (NEW!)
+
+Two comprehensive books are now available:
+
+**[Learning LARC](Books)** - 19 chapters, 450-500 pages
+- Narrative tutorial with 200+ code examples
+- 36 hands-on exercises
+- Real-world case studies
+- ⭐⭐⭐⭐⭐ Publication ready
+
+**[Building with LARC: A Reference Manual](Books)** - 21 chapters, 320-350 pages
+- Complete API reference for 13 components
+- Copy-paste ready recipes
+- Comprehensive error documentation
+- ⭐⭐⭐⭐½ Publication ready
+
+[View Books Documentation →](Books)
 
 ---
 
