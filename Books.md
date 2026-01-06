@@ -16,7 +16,7 @@ A comprehensive, narrative guide to building modern web applications using the L
 #### Book Statistics
 - **Total Chapters**: 19 chapters + 5 appendices
 - **Total Word Count**: ~54,000 words (chapters + appendices)
-- **Estimated Page Count**: 450-500 pages
+- **Total Page Count**: 771 pages (PDF)
 - **Code Examples**: 200+ complete, working examples
 - **Hands-on Exercises**: 36 exercises (4 per chapter in Ch 11-19)
 - **Troubleshooting Sections**: 3-4 problems per chapter (Ch 11-19)
@@ -80,10 +80,11 @@ The definitive technical reference for LARC developers, organized for quick refe
 #### Book Statistics
 - **Total Chapters**: 21 chapters + 7 appendices + comprehensive index
 - **Total Word Count**: ~82,000 words
+- **Total Page Count**: 426 pages (PDF)
 - **Code Examples**: 200+ complete, working examples
 - **Components Documented**: 13 core LARC components
 - **Recipes**: 10+ practical, copy-paste ready patterns
-- **Editorial Rating**: ⭐⭐⭐⭐½ (4.5/5 stars)
+- **Editorial Rating**: ⭐⭐⭐⭐⭐ (5/5 stars)
 
 #### Book Structure
 
@@ -283,6 +284,6 @@ Both books are provided as part of the LARC project and follow the same MIT lice
 
 ---
 
-*Last Updated: December 29, 2025*
-*LARC Version: 3.x*
+*Last Updated: January 5, 2026*
+*LARC Version: 2.0.0*
 *Books Version: 1.0.0*
