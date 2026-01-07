@@ -284,6 +284,6 @@ Both books are provided as part of the LARC project and follow the same MIT lice
 
 ---
 
-*Last Updated: January 5, 2026*
-*LARC Version: 2.0.0*
+*Last Updated: January 6, 2026*
+*LARC Version: 3.0.1*
 *Books Version: 1.0.0*
